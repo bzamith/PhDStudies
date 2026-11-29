@@ -1340,3 +1340,19 @@ For specific categories, please refer to the corresponding files listed below. N
   articleno={255},
 }
 ```
+
+* [96] [Counterfactual Explanation Bake-Off: A Review and Experimental Evaluation for Time Series Classification](https://doi.org/10.1007/s10994-026-07056-4)
+```bibtex
+@article{li2026,
+  author={Li, Peiyu and Bahri, Omar and Boubrahimi, Soukaina Filali and Hamdi, Shah Muhammad},
+  title={Counterfactual Explanation Bake-Off: A Review and Experimental Evaluation for Time Series Classification},
+  journal={Machine Learning},
+  volume={115},
+  number={5},
+  year={2026},
+  month={may},
+  publisher={Kluwer Academic Publishers},
+  issn={0885-6125},
+  doi={10.1007/s10994-026-07056-4}
+}
+```
