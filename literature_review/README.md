@@ -1356,3 +1356,41 @@ For specific categories, please refer to the corresponding files listed below. N
   doi={10.1007/s10994-026-07056-4}
 }
 ```
+
+* [97] [SG-CF: Shapelet-Guided Counterfactual Explanation for Time Series Classification](https://doi.org/10.1109/BigData55660.2022.10020866)
+```bibtex
+@inproceedings{li2022,
+  author={Li, Peiyu and Bahri, Omar and Boubrahimi, Soukaïna Filali and Hamdi, Shah Muhammad},
+  booktitle={2022 IEEE International Conference on Big Data (Big Data)},
+  title={SG-CF: Shapelet-Guided Counterfactual Explanation for Time Series Classification},
+  year={2022},
+  pages={1564--1569},
+  doi={10.1109/BigData55660.2022.10020866}
+}
+```
+
+* [98] [Self-Interpretable Time Series Prediction with Counterfactual Explanations](https://arxiv.org/abs/2306.06024)
+```bibtex
+@misc{yan2023,
+  title={Self-Interpretable Time Series Prediction with Counterfactual Explanations},
+  author={Yan, Jingquan and Wang, Hao},
+  year={2023},
+  eprint={2306.06024},
+  archivePrefix={arXiv},
+  primaryClass={cs.LG},
+  url={https://arxiv.org/abs/2306.06024}
+}
+```
+
+* [99] [Info-CELS: Informative Saliency Map Guided Counterfactual Explanation](https://arxiv.org/abs/2410.20539)
+```bibtex
+@misc{li2024,
+  title={Info-CELS: Informative Saliency Map Guided Counterfactual Explanation},
+  author={Li, Peiyu and Bahri, Omar and Hosseinzadeh, Pouya and Boubrahimi, Soukaïna Filali and Hamdi, Shah Muhammad},
+  year={2024},
+  eprint={2410.20539},
+  archivePrefix={arXiv},
+  primaryClass={cs.LG},
+  url={https://arxiv.org/abs/2410.20539}
+}
+```

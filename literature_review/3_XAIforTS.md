@@ -425,3 +425,16 @@
   numpages={10},
 }
 ```
+
+* [98] [Self-Interpretable Time Series Prediction with Counterfactual Explanations](https://arxiv.org/abs/2306.06024)
+```bibtex
+@misc{yan2023,
+  title={Self-Interpretable Time Series Prediction with Counterfactual Explanations},
+  author={Yan, Jingquan and Wang, Hao},
+  year={2023},
+  eprint={2306.06024},
+  archivePrefix={arXiv},
+  primaryClass={cs.LG},
+  url={https://arxiv.org/abs/2306.06024}
+}
+```
